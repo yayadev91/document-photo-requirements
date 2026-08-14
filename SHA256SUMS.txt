@@ -1,0 +1,2 @@
+4ee5fd82db6dcc21a112aab918c52b376463c2914d31343e1a55b9b922bea555  document-photo-requirements-v1.0.0.json
+49ba03b287d42af6699043b07e23944c0aefa654d60570b215c73b42b37f0779  document-photo-requirements-v1.0.0.csv
