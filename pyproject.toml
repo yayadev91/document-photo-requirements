@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "document-photo-requirements"
+version = "1.1.2"
+description = "Source-reviewed passport, visa and ID photo requirements for 20 countries or regions, as data with a small lookup helper."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "CC-BY-4.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Yanis Barillon" }]
+keywords = [
+  "passport photo",
+  "visa photo",
+  "ID photo",
+  "photo requirements",
+  "travel documents",
+  "open data",
+  "dataset",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Libraries",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://passportvisaphotostudio.com/en/passport-photo-size-atlas"
+Documentation = "https://yayadev91.github.io/document-photo-requirements/"
+Repository = "https://github.com/yayadev91/document-photo-requirements"
+Changelog = "https://github.com/yayadev91/document-photo-requirements/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["python/document_photo_requirements"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"document-photo-requirements.json" = "document_photo_requirements/document-photo-requirements.json"
+"document-photo-requirements.csv" = "document_photo_requirements/document-photo-requirements.csv"
+
+[tool.hatch.build.targets.sdist]
+only-include = [
+  "python",
+  "document-photo-requirements.json",
+  "document-photo-requirements.csv",
+  "README.md",
+  "LICENSE",
+  "CHANGELOG.md",
+  "METHODOLOGY.md",
+  "LIMITATIONS.md",
+  "CORRECTIONS.md",
+]

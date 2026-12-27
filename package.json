@@ -1,0 +1,55 @@
+{
+  "name": "document-photo-requirements",
+  "version": "1.1.2",
+  "description": "Source-reviewed passport, visa and ID photo requirements for 20 countries or regions, as data with a small lookup helper.",
+  "keywords": [
+    "passport-photo",
+    "visa-photo",
+    "id-photo",
+    "photo-requirements",
+    "travel-documents",
+    "open-data",
+    "dataset"
+  ],
+  "homepage": "https://passportvisaphotostudio.com/en/passport-photo-size-atlas",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yayadev91/document-photo-requirements.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yayadev91/document-photo-requirements/issues",
+    "email": "support@passportvisaphotostudio.com"
+  },
+  "license": "CC-BY-4.0",
+  "author": "Yanis Barillon (https://passportvisaphotostudio.com/)",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./data.json": "./document-photo-requirements.json",
+    "./data.csv": "./document-photo-requirements.csv",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "document-photo-requirements.json",
+    "document-photo-requirements.csv",
+    "CHANGELOG.md",
+    "METHODOLOGY.md",
+    "LIMITATIONS.md",
+    "CORRECTIONS.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node tools/build-package.mjs && node tools/build-site.mjs",
+    "test": "node --test"
+  }
+}

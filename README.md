@@ -39,6 +39,29 @@ df = pd.read_csv(url)
 
 The live files may advance after a release. For reproducible work, use a versioned file from this repository and record its checksum.
 
+## Use it as a package
+
+The repository builds as a JavaScript package and as a Python package, both named `document-photo-requirements`. Each carries the same records and a small lookup helper, with no dependency.
+
+```text
+npm install github:yayadev91/document-photo-requirements
+pip install git+https://github.com/yayadev91/document-photo-requirements
+```
+
+```js
+import { getRequirement, version } from 'document-photo-requirements'
+
+const uk = getRequirement('GB', 'passport')
+console.log(version, uk.dimensions.widthMm, uk.dimensions.heightMm) // 1.1.2 35 45
+```
+
+```python
+import document_photo_requirements as dpr
+
+uk = dpr.get_requirement("GB", "passport")
+print(dpr.VERSION, uk["dimensions"]["widthMm"], uk["dimensions"]["heightMm"])  # 1.1.2 35 45
+```
+
 ## Records
 
 <!-- records:start -->
@@ -120,13 +143,15 @@ Released files are never replaced: a correction appears in a new content version
 
 No issuing authority endorses this dataset.
 
-## Rebuild the table and the web page
+## Rebuild the generated files
 
 ```text
 node tools/build-site.mjs
+node tools/build-package.mjs
+npm test
 ```
 
-The script reads `document-photo-requirements.json` and rewrites the table above and `docs/index.html`, which GitHub Pages serves.
+Both scripts read `document-photo-requirements.json`. The first rewrites the table above and `docs/index.html`, which GitHub Pages serves. The second rewrites `index.js`, the entry of the JavaScript package. The Python package reads the JSON and CSV files directly when it is built.
 
 ## Citation
 
