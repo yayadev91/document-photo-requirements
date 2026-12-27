@@ -2,19 +2,15 @@
 
 ## Scope and inclusion
 
-The dataset is a manually normalized snapshot of passport, visa, and national ID photo requirements used by Passport Visa Photo Studio. A record is included only when it has:
+The dataset is a manually normalized snapshot of passport, visa, and national ID photo requirements used by Passport Visa Photo Studio. A record is included only when it has a stored official issuing-authority or standards-source URL, a recorded source-review date, photo dimensions, a background rule, and a head-size or face-position rule.
 
-- a stored official issuing-authority or standards-source URL;
-- a recorded source-review date;
-- photo dimensions;
-- a background rule; and
-- a head-size or face-position rule.
-
-Version 1.0.0 includes 18 records across 14 countries or regions. Inclusion means the record passed the project's source and field-completeness checks; it does not mean an issuing authority endorses the dataset or guarantees a submitted photo will be accepted.
+Content version 1.1.2 includes 24 records across 20 countries or regions. Inclusion means the record passed the project's source and field-completeness checks; it does not mean an issuing authority endorses the dataset or guarantees photo acceptance.
 
 ## Source review
 
-Editors review public government, immigration, embassy, consular, or international standards guidance. Each record stores the source name, source URL, and date last reviewed. When a requirement is spread across more than one official page, the record uses the most directly relevant source and may preserve additional context in its notes or linked canonical guide.
+Editors review public government, immigration, embassy, consular, or international standards guidance. Each record stores the source name, source URL, and date last reviewed. When a requirement is spread across more than one official page, the record uses the most directly relevant source and may preserve additional context in notes or its linked canonical guide.
+
+The latest source review represented in this snapshot is 2026-11-05, when the Canada and France records were rechecked. All other records keep their earlier review dates. Release 1.1.2 rechecked no source.
 
 ## Normalization
 
@@ -28,25 +24,21 @@ Editors review public government, immigration, embassy, consular, or internation
 
 ## Identifiers and ordering
 
-Each record ID combines the jurisdiction code and document type, for example `US:passport`. Records are sorted by this stable ID. Document types in v1.0.0 are `passport`, `visa`, and `idPhoto`.
+Each record ID combines the jurisdiction code and document type, for example `US:passport`. Records are sorted by this stable ID. Document types are `passport`, `visa`, and `idPhoto`.
 
 ## Release metadata
 
-- `schemaVersion` identifies the dataset schema and release line.
+- `schemaVersion` identifies JSON schema compatibility, currently 1.0.0.
+- `datasetVersion` identifies the content release, currently 1.1.2.
+- `releaseDate` is the publication date of the content release, 2026-12-12.
 - `recordCount` must equal the number of records in the JSON array.
-- `lastUpdated` is the most recent `lastReviewed` date among included records.
-- Canonical guide URLs point to the English source-backed guide for the record.
+- `lastUpdated` remains the most recent `lastReviewed` date among included records, 2026-11-05.
+- Canonical guide URLs point to the source-backed guide for the record.
 
-## Quality controls
+The separate content version and release date are compatible additions. Existing schema 1.0.0 record fields and the CSV column list are unchanged. The initial v1.0.0 JSON predates these additions and is preserved as originally released.
 
-The release exporter fails when it encounters duplicate IDs, an inconsistent record count, an incorrect `lastUpdated` value, a version mismatch, or a non-HTTPS official-source or guide URL. The CSV header is checked against the canonical column list. A deterministic SHA-256 manifest protects the JSON and CSV snapshots against accidental modification.
+## Quality controls and versioning
 
-## Versioning
+The exporter validates distinct schema and content versions, unique IDs, record count, latest-review metadata, release chronology, HTTPS source and guide URLs, and the canonical CSV header. SHA-256 checksums cover the exact bytes of the JSON and CSV files.
 
-Releases use semantic versioning:
-
-- Patch: corrected values, fixed links, or clarification that does not change the schema.
-- Minor: new records or backward-compatible fields.
-- Major: incompatible schema or identifier changes.
-
-Released directories are immutable. Corrections are published in a new version under the policy in `CORRECTIONS.md`.
+Content releases use semantic versioning: patch for corrected values or non-breaking clarifications, minor for added records or compatible fields, and major for incompatible schema or identifier changes. Schema compatibility advances separately when needed. Released files are immutable; changed content requires a new version. Historical snapshot checks use historical records and checksums rather than current live data.

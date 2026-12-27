@@ -1,0 +1,30 @@
+{
+  "title": "Verified Document Photo Requirements Dataset",
+  "upload_type": "dataset",
+  "description": "<p>Open reference data on passport, visa and national ID photo requirements: 24 source-reviewed records covering 20 countries or regions, as CSV and JSON. Each record gives the print size, the background, the head size rule, the digital file constraints where they were normalized, the official source it was checked against and the date of that check.</p><p>It is a structured reference collection, not a photo corpus, a training dataset or a model artifact. It is maintained as part of Passport Visa Photo Studio (https://passportvisaphotostudio.com/). The records can be browsed at https://passportvisaphotostudio.com/en/tools/document-photo-requirements-checker and the live files are at https://passportvisaphotostudio.com/data/document-photo-requirements.json and https://passportvisaphotostudio.com/data/document-photo-requirements.csv.</p><p>No issuing authority endorses this dataset, and inclusion does not guarantee that a photo is accepted. Requirements change: check the linked official source before submitting a photo.</p>",
+  "creators": [
+    {
+      "name": "Barillon, Yanis"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "passport photo",
+    "visa photo",
+    "ID photo",
+    "photo requirements",
+    "travel documents",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://passportvisaphotostudio.com/en/passport-photo-size-atlas",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "identifier": "https://passportvisaphotostudio.com/api-docs",
+      "relation": "isDocumentedBy"
+    }
+  ]
+}

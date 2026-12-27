@@ -1,0 +1,1061 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "1.1.2",
+  "releaseDate": "2026-12-12",
+  "lastUpdated": "2026-11-05",
+  "recordCount": 24,
+  "methodology": {
+    "scope": "Only records with a stored official issuing-authority source URL and review date are included.",
+    "digitalGuidance": "Structured digital fields are populated only where the editor preset stores normalized values. Notes can include official and editor-specific guidance; verify unnormalized values against officialSourceUrl.",
+    "dimensionConversions": "widthInchesApprox and heightInchesApprox are mathematical conversions from millimetres rounded to two decimals, not separately sourced issuing-authority values.",
+    "submissionEligibility": "selfServiceEligible is null when the official submission channel was not evaluated, false for a documented restriction, and true only for documented eligibility.",
+    "editorPolicy": "background.preparationMode describes an explicit editor handling policy, not an issuing-authority submission claim; null means no special policy was recorded.",
+    "disclaimer": "Requirements and submission channels can change. Verify the linked official source immediately before submitting a photo; inclusion does not guarantee acceptance."
+  },
+  "records": [
+    {
+      "id": "AR:visa",
+      "country": {
+        "code": "AR",
+        "name": "Argentina"
+      },
+      "documentType": "visa",
+      "dimensions": {
+        "widthMm": 40,
+        "heightMm": 40,
+        "widthInchesApprox": 1.57,
+        "heightInchesApprox": 1.57
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "The cited national tourist-visa checklist specifies printed photographs, not a universal online pixel format."
+        ]
+      },
+      "background": {
+        "requirement": "Plain white background.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "60-78% of photo height",
+        "heightPercent": {
+          "min": 60,
+          "max": 78
+        },
+        "heightMm": null,
+        "widthMm": null
+      },
+      "selfServiceEligible": true,
+      "officialSourceName": "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto de Argentina",
+      "officialSourceUrl": "https://www.cancilleria.gob.ar/es/servicios/visas/visa-para-turismo",
+      "lastReviewed": "2026-08-18",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/visa-photo/argentina"
+    },
+    {
+      "id": "AU:passport",
+      "country": {
+        "code": "AU",
+        "name": "Australia"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": null,
+      "background": {
+        "requirement": "Plain white or light background with contrast.",
+        "hex": "#e9eaec",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "70-80% of photo height · 32-36 mm chin to crown",
+        "heightPercent": {
+          "min": 70,
+          "max": 80
+        },
+        "heightMm": {
+          "min": 32,
+          "max": 36
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "Australian Passport Office",
+      "officialSourceUrl": "https://www.passports.gov.au/help/passport-photos",
+      "lastReviewed": "2026-04-30",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/australia"
+    },
+    {
+      "id": "BR:passport",
+      "country": {
+        "code": "BR",
+        "name": "Brazil"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 50,
+        "heightMm": 70,
+        "widthInchesApprox": 1.97,
+        "heightInchesApprox": 2.76
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "Brazilian passport service normally captures adult applicant photos in person; use the standalone file only if an authority explicitly asks for a digital copy."
+        ]
+      },
+      "background": {
+        "requirement": "Plain white background.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "70-80% of photo height · 49-56 mm chin to crown",
+        "heightPercent": {
+          "min": 70,
+          "max": 80
+        },
+        "heightMm": {
+          "min": 49,
+          "max": 56
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "Polícia Federal do Brasil",
+      "officialSourceUrl": "https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/formulario/pagar-taxa/agendamento/atendimento-presencial/instrucoes-de-atendimento",
+      "lastReviewed": "2026-05-03",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/brazil"
+    },
+    {
+      "id": "BR:visa",
+      "country": {
+        "code": "BR",
+        "name": "Brazil"
+      },
+      "documentType": "visa",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": {
+        "format": "jpeg",
+        "widthPx": 413,
+        "heightPx": 531,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": 2000000,
+        "notes": [
+          "Upload the standalone JPEG/JPG photo, not the printable sheet, when the Brazil eVisa portal asks for one photograph.",
+          "This preset exports the official 413 x 531 px JPEG/JPG format; keep the uploaded file at or below 2 MB."
+        ]
+      },
+      "background": {
+        "requirement": "Plain white background.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "60-80% of photo height",
+        "heightPercent": {
+          "min": 60,
+          "max": 80
+        },
+        "heightMm": null,
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "Brazil eVisa official portal / VFS Global",
+      "officialSourceUrl": "https://brazil.vfsevisa.com/assets/docs/Sample-Photo-Brazil-eVisa.pdf",
+      "lastReviewed": "2026-08-09",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/visa-photo/brazil"
+    },
+    {
+      "id": "CA:passport",
+      "country": {
+        "code": "CA",
+        "name": "Canada"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 50,
+        "heightMm": 70,
+        "widthInchesApprox": 1.97,
+        "heightInchesApprox": 2.76
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "Online passport renewals need a digital photo taken in person by a commercial photographer. A file from this tool is not accepted."
+        ]
+      },
+      "background": {
+        "requirement": "Plain white or light-coloured background with face contrast.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "44-51% of photo height · 31-36 mm chin to crown",
+        "heightPercent": {
+          "min": 44,
+          "max": 51
+        },
+        "heightMm": {
+          "min": 31,
+          "max": 36
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": false,
+      "officialSourceName": "Immigration, Refugees and Citizenship Canada",
+      "officialSourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html",
+      "lastReviewed": "2026-11-05",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/canada"
+    },
+    {
+      "id": "CN:visa",
+      "country": {
+        "code": "CN",
+        "name": "China"
+      },
+      "documentType": "visa",
+      "dimensions": {
+        "widthMm": 33,
+        "heightMm": 48,
+        "widthInchesApprox": 1.3,
+        "heightInchesApprox": 1.89
+      },
+      "digitalConstraints": {
+        "format": "jpeg",
+        "widthPx": 420,
+        "heightPx": 560,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "The China online visa application (COVA) asks for a JPEG of 354-420 × 472-560 pixels in a 3:4 ratio, usually 40-120 KB. The standalone file from this preset is a 420 × 560 pixel JPEG made for that upload. It keeps the head size and position of the 33 × 48 mm photo, and the print sheet keeps the 33 × 48 mm size."
+        ]
+      },
+      "background": {
+        "requirement": "Plain white or close-to-white background with no shadows or objects.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "58.3-68.8% of photo height · 28-33 mm chin to crown · 15-22 mm head width",
+        "heightPercent": {
+          "min": 58.3,
+          "max": 68.8
+        },
+        "heightMm": {
+          "min": 28,
+          "max": 33
+        },
+        "widthMm": {
+          "min": 15,
+          "max": 22
+        }
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "Chinese Visa Application Service Center / Consular Department of the Ministry of Foreign Affairs",
+      "officialSourceUrl": "https://pdf.visaforchina.cn/HKG3_EN/tongzhigonggao/405566224299331584.html",
+      "lastReviewed": "2026-08-06",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/visa-photo/china"
+    },
+    {
+      "id": "CO:visa",
+      "country": {
+        "code": "CO",
+        "name": "Colombia"
+      },
+      "documentType": "visa",
+      "dimensions": {
+        "widthMm": 30,
+        "heightMm": 40,
+        "widthInchesApprox": 1.18,
+        "heightInchesApprox": 1.57
+      },
+      "digitalConstraints": {
+        "format": "jpeg",
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": 300000,
+        "notes": [
+          "Upload the standalone JPG, not the printable sheet, to the Colombian visa application.",
+          "Keep the final file at or below the official 300 KB limit."
+        ]
+      },
+      "background": {
+        "requirement": "Plain white background with no shadows or other people.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "60-78% of photo height",
+        "heightPercent": {
+          "min": 60,
+          "max": 78
+        },
+        "heightMm": null,
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "Ministerio de Relaciones Exteriores de Colombia",
+      "officialSourceUrl": "https://www.cancilleria.gov.co/sites/default/files/FOTOS2025/Infografia%20fotografia%20para%20visas%20espa%C3%B1ol%20e%20ingles.pdf",
+      "lastReviewed": "2026-08-18",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/visa-photo/colombia"
+    },
+    {
+      "id": "DE:passport",
+      "country": {
+        "code": "DE",
+        "name": "Germany"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "A standalone file from this tool is not accepted for the domestic German passport process because the authority retrieves the photo through its secure provider channel."
+        ]
+      },
+      "background": {
+        "requirement": "Single-colour, shadow-free background with contrast to face and hair.",
+        "hex": "#e9eaec",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "70-80% of photo height · 32-36 mm chin to crown",
+        "heightPercent": {
+          "min": 70,
+          "max": 80
+        },
+        "heightMm": {
+          "min": 32,
+          "max": 36
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": false,
+      "officialSourceName": "Federal Foreign Office / Federal Ministry of the Interior and Community",
+      "officialSourceUrl": "https://www.auswaertiges-amt.de/resource/blob/2557804/bae5d6c6a4bb3459c019132f10fad3d4/fotomustertafel-deutsch-drag-drop-data.pdf",
+      "lastReviewed": "2026-08-09",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/germany"
+    },
+    {
+      "id": "DZ:passport",
+      "country": {
+        "code": "DZ",
+        "name": "Algeria"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": null,
+      "background": {
+        "requirement": "Plain, even white background with no border or shadow.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "71.1-80% of photo height · 32-36 mm chin to crown",
+        "heightPercent": {
+          "min": 71.1,
+          "max": 80
+        },
+        "heightMm": {
+          "min": 32,
+          "max": 36
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": true,
+      "officialSourceName": "Ministère de l'Intérieur, des Collectivités Locales et des Transports d'Algérie",
+      "officialSourceUrl": "https://passeport.interieur.gov.dz/fr/Informations_Fr/Normes_Photographie",
+      "lastReviewed": "2026-08-18",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/fr/photo-passeport/algerie"
+    },
+    {
+      "id": "EG:passport",
+      "country": {
+        "code": "EG",
+        "name": "Egypt"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 40,
+        "heightMm": 60,
+        "widthInchesApprox": 1.57,
+        "heightInchesApprox": 2.36
+      },
+      "digitalConstraints": null,
+      "background": {
+        "requirement": "Plain white background.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "60-78% of photo height",
+        "heightPercent": {
+          "min": 60,
+          "max": 78
+        },
+        "heightMm": null,
+        "widthMm": null
+      },
+      "selfServiceEligible": true,
+      "officialSourceName": "Ministry of Foreign Affairs of Egypt",
+      "officialSourceUrl": "https://www.mfa.gov.eg/ar/ConsularServicesAndTransactions/Details/73",
+      "lastReviewed": "2026-08-18",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/egypt"
+    },
+    {
+      "id": "EU:visa",
+      "country": {
+        "code": "EU",
+        "name": "Schengen area"
+      },
+      "documentType": "visa",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": null,
+      "background": {
+        "requirement": "Plain light-coloured background, such as light grey or off-white.",
+        "hex": "#e9eaec",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "70-80% of photo height",
+        "heightPercent": {
+          "min": 70,
+          "max": 80
+        },
+        "heightMm": null,
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "European Commission / ICAO photo standards",
+      "officialSourceUrl": "https://home-affairs.ec.europa.eu/document/download/5bb16566-c8c2-4afb-b038-530f488cb72a_en?filename=icao_photograph_guidelines_en.pdf",
+      "lastReviewed": "2026-04-30",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/visa-photo/schengen-area"
+    },
+    {
+      "id": "FR:idPhoto",
+      "country": {
+        "code": "FR",
+        "name": "France"
+      },
+      "documentType": "idPhoto",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "A standalone file from this tool does not meet the French rule, which requires a licensed professional or an approved booth."
+        ]
+      },
+      "background": {
+        "requirement": "Plain light grey or light blue; white is not accepted.",
+        "hex": "#e9eaec",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "70-80% of photo height · 32-36 mm chin to crown",
+        "heightPercent": {
+          "min": 70,
+          "max": 80
+        },
+        "heightMm": {
+          "min": 32,
+          "max": 36
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": false,
+      "officialSourceName": "ANTS — Agence Nationale des Titres Sécurisés",
+      "officialSourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10619",
+      "lastReviewed": "2026-11-05",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/id-photo/france"
+    },
+    {
+      "id": "FR:passport",
+      "country": {
+        "code": "FR",
+        "name": "France"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "A standalone file from this tool does not meet the French rule, which requires a licensed professional or an approved booth."
+        ]
+      },
+      "background": {
+        "requirement": "Plain light grey or light blue; white is not accepted.",
+        "hex": "#e9eaec",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "70-80% of photo height · 32-36 mm chin to crown",
+        "heightPercent": {
+          "min": 70,
+          "max": 80
+        },
+        "heightMm": {
+          "min": 32,
+          "max": 36
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": false,
+      "officialSourceName": "ANTS — Agence Nationale des Titres Sécurisés",
+      "officialSourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10619",
+      "lastReviewed": "2026-11-05",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/france"
+    },
+    {
+      "id": "GB:passport",
+      "country": {
+        "code": "GB",
+        "name": "United Kingdom"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "GOV.UK's digital-photo page requires at least 600 pixels wide by 750 pixels tall; this preset exports about 827 × 1063 pixels.",
+          "If the online passport service asks for an uncropped source photo, follow its in-application crop flow rather than uploading the printable sheet."
+        ]
+      },
+      "background": {
+        "requirement": "Plain cream or light grey with clear contrast.",
+        "hex": "#e9eaec",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "64-75% of photo height · 29-34 mm chin to crown",
+        "heightPercent": {
+          "min": 64,
+          "max": 75
+        },
+        "heightMm": {
+          "min": 29,
+          "max": 34
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "HM Passport Office",
+      "officialSourceUrl": "https://www.gov.uk/photos-for-passports/photo-requirements",
+      "lastReviewed": "2026-04-30",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/united-kingdom"
+    },
+    {
+      "id": "ID:passport",
+      "country": {
+        "code": "ID",
+        "name": "Indonesia"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 51,
+        "heightMm": 51,
+        "widthInchesApprox": 2.01,
+        "heightInchesApprox": 2.01
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "Use the standalone HD file only when an immigration office, consulate, or related authority explicitly asks for a supplied photo."
+        ]
+      },
+      "background": {
+        "requirement": "Plain light background; Indonesian passport office capture uses a white background.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "70-80% of photo height",
+        "heightPercent": {
+          "min": 70,
+          "max": 80
+        },
+        "heightMm": null,
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "Direktorat Jenderal Imigrasi Republik Indonesia / ICAO photo guidance",
+      "officialSourceUrl": "https://jogja.imigrasi.go.id/wp-content/uploads/2022/11/Aturan-ICAO-tentang-Foto-Paspor.pdf",
+      "lastReviewed": "2026-05-03",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/indonesia"
+    },
+    {
+      "id": "IN:passport",
+      "country": {
+        "code": "IN",
+        "name": "India"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": {
+        "format": "jpeg",
+        "widthPx": 630,
+        "heightPx": 810,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "Passport Seva's ICAO guideline specifies exactly 630 × 810 pixels, so the standalone file from this preset uses that size."
+        ]
+      },
+      "background": {
+        "requirement": "Plain white background.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "80-85% of photo height",
+        "heightPercent": {
+          "min": 80,
+          "max": 85
+        },
+        "heightMm": null,
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "Passport Seva, Government of India",
+      "officialSourceUrl": "https://mportal.passportindia.gov.in/pdf/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf",
+      "lastReviewed": "2026-04-30",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/india"
+    },
+    {
+      "id": "IN:visa",
+      "country": {
+        "code": "IN",
+        "name": "India"
+      },
+      "documentType": "visa",
+      "dimensions": {
+        "widthMm": 51,
+        "heightMm": 51,
+        "widthInchesApprox": 2.01,
+        "heightInchesApprox": 2.01
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "India's online visa upload guide requires a JPEG between 10 KB and 300 KB, square dimensions, and 350 × 350 to 1000 × 1000 pixels.",
+          "This preset exports a square JPEG at about 602 × 602 pixels, which clears the published pixel window."
+        ]
+      },
+      "background": {
+        "requirement": "Plain light-coloured or white background.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "49-69% of photo height · 25-35 mm chin to crown",
+        "heightPercent": {
+          "min": 49,
+          "max": 69
+        },
+        "heightMm": {
+          "min": 25,
+          "max": 35
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "Bureau of Immigration, Government of India",
+      "officialSourceUrl": "https://indianvisaonline.gov.in/visa/instruction.html",
+      "lastReviewed": "2026-04-30",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/visa-photo/india"
+    },
+    {
+      "id": "JP:passport",
+      "country": {
+        "code": "JP",
+        "name": "Japan"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "Domestic online applications accept a pre-taken face photo as JPG up to 600 KB.",
+          "Online applications from abroad accept JPG, JPEG, BMP, or PNG from 20 KB to 2 MB; portal compression can still trigger a size error."
+        ]
+      },
+      "background": {
+        "requirement": "Plain white or light background, with no shadows or patterns.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "70-80% of photo height · 32-36 mm chin to crown",
+        "heightPercent": {
+          "min": 70,
+          "max": 80
+        },
+        "heightMm": {
+          "min": 32,
+          "max": 36
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "Ministry of Foreign Affairs of Japan",
+      "officialSourceUrl": "https://www.mofa.go.jp/mofaj/toko/passport/ic_photo.html",
+      "lastReviewed": "2026-08-06",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/japan"
+    },
+    {
+      "id": "MA:passport",
+      "country": {
+        "code": "MA",
+        "name": "Morocco"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": null,
+      "background": {
+        "requirement": "Plain light grey or light blue background, without a border, pattern, or shadow.",
+        "hex": "#e5e7e9",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "60-78% of photo height",
+        "heightPercent": {
+          "min": 60,
+          "max": 78
+        },
+        "heightMm": null,
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "Ministère de l'Intérieur du Maroc",
+      "officialSourceUrl": "https://www.passeport.ma/PDF/NORMES%20POUR%20LES%20PHOTOGRAPHIES.pdf",
+      "lastReviewed": "2026-08-18",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/fr/photo-passeport/maroc"
+    },
+    {
+      "id": "MY:passport",
+      "country": {
+        "code": "MY",
+        "name": "Malaysia"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 50,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.97
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "Use the standalone HD file only when Malaysian Immigration or a representative office asks for a supplied photo."
+        ]
+      },
+      "background": {
+        "requirement": "White background without shadow.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "50-60% of photo height · 25-30 mm chin to crown",
+        "heightPercent": {
+          "min": 50,
+          "max": 60
+        },
+        "heightMm": {
+          "min": 25,
+          "max": 30
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "Immigration Department of Malaysia",
+      "officialSourceUrl": "https://www.imi.gov.my/index.php/en/main-services/passport/malaysian-international-passport/",
+      "lastReviewed": "2026-08-06",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/malaysia"
+    },
+    {
+      "id": "SG:passport",
+      "country": {
+        "code": "SG",
+        "name": "Singapore"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": null,
+      "background": {
+        "requirement": "Plain white background; use light grey only when white hair needs contrast.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "55.6-77.8% of photo height · 25-35 mm chin to crown",
+        "heightPercent": {
+          "min": 55.6,
+          "max": 77.8
+        },
+        "heightMm": {
+          "min": 25,
+          "max": 35
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "Immigration & Checkpoints Authority Singapore",
+      "officialSourceUrl": "https://www.ica.gov.sg/photo-guidelines",
+      "lastReviewed": "2026-04-30",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/singapore"
+    },
+    {
+      "id": "US:passport",
+      "country": {
+        "code": "US",
+        "name": "United States"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 51,
+        "heightMm": 51,
+        "widthInchesApprox": 2.01,
+        "heightInchesApprox": 2.01
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "For U.S. online passport renewal, the upload page accepts JPG/JPEG/PNG/HEIC/HEIF files between 54 KB and 10 MB and lets you reposition or crop in the application.",
+          "Use the standalone JPEG when you need a ready 2 x 2 inch file; if the State Department portal asks for an uncropped source photo, follow the portal crop flow."
+        ]
+      },
+      "background": {
+        "requirement": "Plain white or off-white, with no shadows, texture, or lines.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "50-69% of photo height · 25-35 mm chin to crown",
+        "heightPercent": {
+          "min": 50,
+          "max": 69
+        },
+        "heightMm": {
+          "min": 25,
+          "max": 35
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "U.S. Department of State",
+      "officialSourceUrl": "https://travel.state.gov/en/passports/apply/help/photos.html",
+      "lastReviewed": "2026-08-11",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/united-states"
+    },
+    {
+      "id": "US:visa",
+      "country": {
+        "code": "US",
+        "name": "United States"
+      },
+      "documentType": "visa",
+      "dimensions": {
+        "widthMm": 51,
+        "heightMm": 51,
+        "widthInchesApprox": 2.01,
+        "heightInchesApprox": 2.01
+      },
+      "digitalConstraints": {
+        "format": null,
+        "widthPx": null,
+        "heightPx": null,
+        "minWidthPx": null,
+        "minHeightPx": null,
+        "maxFileSizeBytes": null,
+        "notes": [
+          "DS-160 and DS-260 portals require a square JPEG between 600 × 600 and 1200 × 1200 pixels, with a 240 KB cap on the State Department digital-image page.",
+          "This preset exports a square JPEG at about 602 × 602 pixels, which clears the published pixel window."
+        ]
+      },
+      "background": {
+        "requirement": "Plain white or off-white, with no shadows.",
+        "hex": "#ffffff",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "50-69% of photo height · 25-35 mm chin to crown",
+        "heightPercent": {
+          "min": 50,
+          "max": 69
+        },
+        "heightMm": {
+          "min": 25,
+          "max": 35
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": null,
+      "officialSourceName": "U.S. Department of State",
+      "officialSourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html",
+      "lastReviewed": "2026-08-11",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/visa-photo/united-states"
+    },
+    {
+      "id": "ZA:passport",
+      "country": {
+        "code": "ZA",
+        "name": "South Africa"
+      },
+      "documentType": "passport",
+      "dimensions": {
+        "widthMm": 35,
+        "heightMm": 45,
+        "widthInchesApprox": 1.38,
+        "heightInchesApprox": 1.77
+      },
+      "digitalConstraints": null,
+      "background": {
+        "requirement": "Plain light grey or cream background with no shadows or texture.",
+        "hex": "#ece9df",
+        "preparationMode": null
+      },
+      "headRule": {
+        "summary": "64.4-75.6% of photo height · 29-34 mm chin to crown",
+        "heightPercent": {
+          "min": 64.4,
+          "max": 75.6
+        },
+        "heightMm": {
+          "min": 29,
+          "max": 34
+        },
+        "widthMm": null
+      },
+      "selfServiceEligible": true,
+      "officialSourceName": "Department of International Relations and Cooperation of South Africa",
+      "officialSourceUrl": "https://www.dirco.gov.za/uk/wp-content/uploads/sites/5/2024/04/Passport_Photo_Requirements.pdf",
+      "lastReviewed": "2026-08-18",
+      "canonicalGuideUrl": "https://passportvisaphotostudio.com/en/passport-photo/south-africa"
+    }
+  ]
+}
